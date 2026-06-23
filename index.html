@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>ｾﾞﾝﾌﾞ〇〇ﾉｺﾄﾃﾞｽ</title>
+    </head>
+
+    <body>
+        <h1>ｾﾞﾝﾌﾞ〇〇ﾉｺﾄﾃﾞｽ</h1>
+
+        <h3>だれのこと？</h3>
+
+        <button onclick="showImage01()">お前</button>
+        <div id="omae" style="display: none;">
+            <p>ｾﾞﾝﾌﾞｵﾏｴﾉｺﾄﾃﾞｽ</p>
+            <img src="omae.png" width="200px">
+        </div>
+
+        <button onclick="showImage02()">自分</button>
+        <div id="jibun" style="display: none;">
+            <p>ｾﾞﾝﾌﾞｼﾞﾌﾞﾝﾉｺﾄﾃﾞｽ</p>
+            <img src="jibun.jpg" width="200px">
+        </div>
+
+        <script>
+            function showImage01() {
+                document.getElementById("omae").style.display = "block";
+            }
+        </script>
+        <script>
+            function showImage02() {
+                document.getElementById("jibun").style.display = "block";
+            }
+        </script>
+    </body>
+</html>
